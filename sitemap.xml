@@ -9,16 +9,18 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://golden-spoon-sigma.vercel.app/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://golden-spoon-sigma.vercel.app/"/>
-    <image:image>
-      <image:loc>https://golden-spoon-sigma.vercel.app/images/hero.jpg</image:loc>
-      <image:title>The Golden Spoon halal restaurant hero image</image:title>
-    </image:image>
+    <image:image><image:loc>https://golden-spoon-sigma.vercel.app/images/hero.jpg</image:loc><image:title>The Golden Spoon halal restaurant hero image</image:title></image:image>
+    <image:image><image:loc>https://golden-spoon-sigma.vercel.app/images/gal-biryani.jpg</image:loc><image:title>Chicken biryani at The Golden Spoon</image:title></image:image>
+    <image:image><image:loc>https://golden-spoon-sigma.vercel.app/images/gal-storefront.jpg</image:loc><image:title>The Golden Spoon storefront in Minxiong, Chiayi</image:title></image:image>
   </url>
   <url><loc>https://golden-spoon-sigma.vercel.app/ccu.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://golden-spoon-sigma.vercel.app/chiayi-halal.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://golden-spoon-sigma.vercel.app/menu.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://golden-spoon-sigma.vercel.app/minxiong.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://golden-spoon-sigma.vercel.app/human.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://golden-spoon-sigma.vercel.app/hybrid.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://golden-spoon-sigma.vercel.app/AI-generated.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://golden-spoon-sigma.vercel.app/pakistani-restaurant-chiayi.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://golden-spoon-sigma.vercel.app/muslim-food-taiwan.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://golden-spoon-sigma.vercel.app/faq.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://golden-spoon-sigma.vercel.app/human.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://golden-spoon-sigma.vercel.app/hybrid.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://golden-spoon-sigma.vercel.app/AI-generated.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

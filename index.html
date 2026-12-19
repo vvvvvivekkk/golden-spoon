@@ -56,29 +56,36 @@
 <meta name="twitter:image" content="https://golden-spoon-sigma.vercel.app/images/hero.jpg">
 <meta name="twitter:image:alt" content="Chicken biryani at The Golden Spoon halal restaurant in Minxiong, Chiayi">
 
-<!-- Structured Data: Restaurant JSON-LD (Google rich results) -->
+<!-- Structured Data: Restaurant JSON-LD (verified against Google Business Profile 2026-12-19) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": "https://golden-spoon-sigma.vercel.app/#restaurant",
   "name": "The Golden Spoon",
-  "alternateName": ["金湯匙", "金湯匙清真餐廳", "Golden Spoon Halal"],
-  "description": "Authentic halal Pakistani and Indian cuisine in Minxiong, Chiayi, Taiwan — near National Chung Cheng University (CCU). Signature biryani, curries, paratha, samosas and mango lassi.",
+  "alternateName": ["金湯匙", "金湯匙清真餐廳", "Golden Spoon Halal Restaurant", "The Golden Spoon 金湯匙 Halal Restaurant"],
+  "description": "Authentic halal Pakistani and Indian cuisine in Minxiong Township, Chiayi County, Taiwan — a short ride from National Chung Cheng University (CCU). Signature chicken biryani, curries, paratha, samosas and mango lassi. 4.6 stars on Google.",
   "url": "https://golden-spoon-sigma.vercel.app/",
   "image": [
     "https://golden-spoon-sigma.vercel.app/images/hero.jpg",
     "https://golden-spoon-sigma.vercel.app/images/gal-biryani.jpg",
-    "https://golden-spoon-sigma.vercel.app/images/gal-storefront.jpg"
+    "https://golden-spoon-sigma.vercel.app/images/gal-storefront.jpg",
+    "https://golden-spoon-sigma.vercel.app/images/gal-dining.jpg",
+    "https://golden-spoon-sigma.vercel.app/images/atmosphere.jpg"
   ],
+  "logo": "https://golden-spoon-sigma.vercel.app/images/hero.jpg",
   "servesCuisine": ["Pakistani", "Indian", "Halal", "South Asian"],
   "acceptsReservations": "False",
   "paymentAccepted": "Cash",
   "currenciesAccepted": "TWD",
+  "priceRange": "NT$1-NT$200",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=The+Golden+Spoon+%E9%87%91%E6%B9%AF%E5%8C%99+Minxiong",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "No. 259 Wuguwang Section, Beidou Village",
     "addressLocality": "Minxiong Township",
     "addressRegion": "Chiayi County",
+    "postalCode": "621",
     "addressCountry": "TW"
   },
   "geo": {
@@ -95,13 +102,85 @@
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
       "opens": "16:00",
-      "closes": "23:00"
+      "closes": "22:30"
     }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "133",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Outdoor seating", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Takeaway", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Dine-in", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Cash only", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "No pork served", "value": true }
   ],
   "areaServed": [
     { "@type": "Place", "name": "Minxiong Township" },
     { "@type": "Place", "name": "Chiayi County" },
+    { "@type": "Place", "name": "Chiayi City" },
     { "@type": "CollegeOrUniversity", "name": "National Chung Cheng University (CCU)" }
+  ],
+  "knowsAbout": ["Pakistani cuisine", "Indian cuisine", "Halal food", "Biryani", "South Asian food"]
+}
+</script>
+
+<!-- Structured Data: Menu -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "name": "The Golden Spoon Menu",
+  "hasMenuSection": [
+    {
+      "@type": "MenuSection",
+      "name": "Signature Dishes",
+      "hasMenuItem": [
+        { "@type": "MenuItem", "name": "Chicken Biryani", "description": "Fragrant basmati rice with spiced halal chicken — our signature dish." },
+        { "@type": "MenuItem", "name": "Curry & Roti", "description": "Pakistani-style curry with fresh roti bread. Chicken, mutton or vegetarian." }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Snacks & Rolls",
+      "hasMenuItem": [
+        { "@type": "MenuItem", "name": "Paratha Roll", "description": "Flaky flatbread rolled with spiced chicken or vegetables." },
+        { "@type": "MenuItem", "name": "Samosa", "description": "Crispy triangular pastries with savory filling." },
+        { "@type": "MenuItem", "name": "Shawarma", "description": "Middle Eastern spiced meat in flatbread." }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Vegetarian",
+      "hasMenuItem": [
+        { "@type": "MenuItem", "name": "Aalu Palak", "description": "Potato and spinach curry." },
+        { "@type": "MenuItem", "name": "Yellow Daal", "description": "Mild yellow lentil stew." }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Drinks & Desserts",
+      "hasMenuItem": [
+        { "@type": "MenuItem", "name": "Mango Lassi", "description": "Sweet mango yogurt drink." },
+        { "@type": "MenuItem", "name": "Milk Tea", "description": "Spiced South Asian chai." },
+        { "@type": "MenuItem", "name": "Gulab Jamun", "description": "Warm milk dough balls in rose-cardamom syrup." }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Structured Data: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "The Golden Spoon 金湯匙", "item": "https://golden-spoon-sigma.vercel.app/" }
   ]
 }
 </script>
@@ -608,6 +687,22 @@ html[lang="zh-Hant"] .mbar a{letter-spacing:.24em}
   .hero-ctas{flex-direction:column}
 }
 </style>
+
+<!-- PWA manifest -->
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#351A08">
+<meta name="application-name" content="The Golden Spoon">
+<meta name="apple-mobile-web-app-title" content="The Golden Spoon">
+
+<!-- Favicons -->
+<link rel="icon" type="image/jpeg" href="/images/hero.jpg">
+<link rel="apple-touch-icon" href="/images/hero.jpg">
+
+<!-- Preload hero image for better LCP (Core Web Vitals) -->
+<link rel="preload" as="image" href="/images/hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
 </head>
 <body>
 <!-- ================= NAV (announcement rides inside the fixed header) ================= -->

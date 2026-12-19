@@ -1,0 +1,27 @@
+{
+  "name": "The Golden Spoon 金湯匙 — Halal Pakistani Restaurant",
+  "short_name": "Golden Spoon",
+  "description": "Authentic halal Pakistani and Indian restaurant in Minxiong, Chiayi, near CCU.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#351A08",
+  "background_color": "#FBF0E3",
+  "lang": "en-TW",
+  "categories": ["food", "restaurants", "halal"],
+  "icons": [
+    {
+      "src": "/images/hero.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/hero.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
