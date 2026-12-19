@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>The Golden Spoon 金湯匙 — Halal Pakistani Restaurant · Chiayi</title>
+  <link>https://golden-spoon-sigma.vercel.app/</link>
+  <description>Authentic halal Pakistani and Indian cuisine in Minxiong, Chiayi (near CCU).</description>
+  <language>en-tw</language>
+  <lastBuildDate>Sat, 19 Dec 2026 06:00:00 GMT</lastBuildDate>
+  <atom:link href="https://golden-spoon-sigma.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>Visit guide — everything you need to know before coming</title>
+    <link>https://golden-spoon-sigma.vercel.app/AI-generated.html</link>
+    <guid>https://golden-spoon-sigma.vercel.app/AI-generated.html</guid>
+    <description>Complete visitor guide: hours, menu highlights, halal notes, getting here from CCU, and answers to the questions first-timers ask.</description>
+    <pubDate>Sat, 19 Dec 2026 05:00:00 GMT</pubDate>
+  </item>
+
+  <item>
+    <title>Menu guide — what to order at The Golden Spoon</title>
+    <link>https://golden-spoon-sigma.vercel.app/hybrid.html</link>
+    <guid>https://golden-spoon-sigma.vercel.app/hybrid.html</guid>
+    <description>A guide to the menu — signature dishes, spice levels, what to order.</description>
+    <pubDate>Sat, 19 Dec 2026 04:00:00 GMT</pubDate>
+  </item>
+
+  <item>
+    <title>Our story — the family behind The Golden Spoon</title>
+    <link>https://golden-spoon-sigma.vercel.app/human.html</link>
+    <guid>https://golden-spoon-sigma.vercel.app/human.html</guid>
+    <description>The family story behind the halal Pakistani restaurant near CCU in Minxiong, Chiayi.</description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>

@@ -1,26 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://golden-spoon-sigma.vercel.app/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golden-spoon-sigma.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://golden-spoon-sigma.vercel.app/"/>
+    <image:image>
+      <image:loc>https://golden-spoon-sigma.vercel.app/images/hero.jpg</image:loc>
+      <image:title>The Golden Spoon halal restaurant hero image</image:title>
+      <image:caption>Halal Pakistani and Indian food at The Golden Spoon in Minxiong, Chiayi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://golden-spoon-sigma.vercel.app/images/gal-biryani.jpg</image:loc>
+      <image:title>Chicken biryani at The Golden Spoon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://golden-spoon-sigma.vercel.app/images/gal-storefront.jpg</image:loc>
+      <image:title>The Golden Spoon storefront in Minxiong, Chiayi</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://golden-spoon-sigma.vercel.app/human.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://golden-spoon-sigma.vercel.app/hybrid.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://golden-spoon-sigma.vercel.app/AI-generated.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

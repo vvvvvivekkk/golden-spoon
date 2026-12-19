@@ -1,0 +1,16 @@
+/* THE GOLDEN SPOON 金湯匙 */
+
+/* TEAM */
+Restaurant: The Golden Spoon 金湯匙 清真餐廳
+Location: Minxiong Township, Chiayi County, Taiwan
+Phone: 0983 575 023
+Instagram: @thegoldenspoon_halal
+
+/* WEBSITE */
+Built by: CCU exchange students (SEO class 115-1, Group 8)
+Deployed: Dec 2026
+Last update: Dec 19, 2026
+Stack: HTML · CSS · Vercel
+
+/* THANKS */
+To the Golden Spoon family for the biryani.
