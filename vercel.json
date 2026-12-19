@@ -1,0 +1,39 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/menu.html", "destination": "/menu", "permanent": true },
+    { "source": "/ccu.html", "destination": "/ccu", "permanent": true },
+    { "source": "/chiayi-halal.html", "destination": "/chiayi-halal", "permanent": true },
+    { "source": "/minxiong.html", "destination": "/minxiong", "permanent": true },
+    { "source": "/faq.html", "destination": "/faq", "permanent": true },
+    { "source": "/pakistani-restaurant-chiayi.html", "destination": "/pakistani-restaurant-chiayi", "permanent": true },
+    { "source": "/muslim-food-taiwan.html", "destination": "/muslim-food-taiwan", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/location", "destination": "/#location", "permanent": false },
+    { "source": "/hours", "destination": "/#hours", "permanent": false },
+    { "source": "/order", "destination": "https://www.foodpanda.com.tw", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(self)" }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    }
+  ]
+}
